@@ -332,7 +332,7 @@ def _run_inference(pipeline_name: str, pil_img: Image.Image):
 
 
 def main() -> None:
-    st.set_page_config(page_title="Detecção de Anomálias", layout="wide", initial_sidebar_state="collapsed")
+    st.set_page_config(page_title="Detecção de Anomalias", layout="wide", initial_sidebar_state="collapsed")
     _inject_css()
     _navbar()
 
@@ -344,7 +344,7 @@ def main() -> None:
 
     with left:
         st.markdown('<div class="glass">', unsafe_allow_html=True)
-        st.markdown('<div class="h1">Detecção de Anomálias</div>', unsafe_allow_html=True)
+        st.markdown('<div class="h1">Detecção de Anomalias</div>', unsafe_allow_html=True)
         st.markdown(
             '<div class="p">Faça o Upload da imagem e execute o detector <b>Grad-CAM</b> para explicabilidade ou <b>Pix2Pix</b> para reconstrução e mapa <b>ΔE2000</b>.</div>',
             unsafe_allow_html=True,
@@ -388,7 +388,7 @@ def main() -> None:
 
           json_slot.code(json.dumps(m, indent=2, ensure_ascii=False), language="json")
       else:
-          expl_slot.info("As métricas aparecerão aqui após a inferência.")
+          expl_slot.info("Faça a inferência.")
 
 
     st.markdown('</div>', unsafe_allow_html=True)
@@ -448,7 +448,7 @@ def main() -> None:
         """
 <div style="height:22px;"></div>
 <div class="p" style="text-align:center; opacity:.9;">
-  Diagnóstico Visual Por Meio da Detecção de Anomálias
+  Diagnóstico Visual Por Meio da Detecção de Anomalias
 </div>
         """,
         unsafe_allow_html=True,
